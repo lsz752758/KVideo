@@ -1,35 +1,19 @@
 [
     {
-        "id": "hongniu",
-        "name": "红牛资源",
-        "baseUrl": "https://www.hongniuzy2.com/api.php/provide/vod",
-        "group": "normal",
-        "enabled": true,
-        "priority": 1
-    },
-    {
         "id": "xinlang2",
         "name": "新浪HTTPS",
         "baseUrl": "https://api.xinlangapi.com/xinlangapi.php/provide/vod",
         "group": "normal",
         "enabled": true,
+        "priority": 1
+    },
+    {
+        "id": "wujinnet",
+        "name": "无尽NET",
+        "baseUrl": "https://api.wujinapi.net/api.php/provide/vod",
+        "group": "normal",
+        "enabled": true,
         "priority": 2
-    },
-    {
-        "id": "feifan1",
-        "name": "非凡线路1",
-        "baseUrl": "http://ffzy1.tv/api.php/provide/vod",
-        "group": "normal",
-        "enabled": true,
-        "priority": 3
-    },
-    {
-        "id": "tianyazy",
-        "name": "天涯海角",
-        "baseUrl": "https://tyyszyapi.com/api.php/provide/vod",
-        "group": "normal",
-        "enabled": true,
-        "priority": 4
     },
     {
         "id": "guangsu",
@@ -37,23 +21,15 @@
         "baseUrl": "https://api.guangsuapi.com/api.php/provide/vod",
         "group": "normal",
         "enabled": true,
-        "priority": 5
+        "priority": 3
     },
     {
-        "id": "baiduyun",
-        "name": "百度云资源",
-        "baseUrl": "https://api.apibdzy.com/api.php/provide/vod",
+        "id": "jiangyu",
+        "name": "鲸鱼资源",
+        "baseUrl": "https://jyzyapi.com/provide/vod",
         "group": "normal",
         "enabled": true,
-        "priority": 6
-    },
-    {
-        "id": "wujin",
-        "name": "无尽资源",
-        "baseUrl": "https://api.wujinapi.com/api.php/provide/vod",
-        "group": "normal",
-        "enabled": true,
-        "priority": 7
+        "priority": 4
     },
     {
         "id": "caijikuaichezyorg",
@@ -61,79 +37,7 @@
         "baseUrl": "https://caiji.kuaichezy.org/api.php/provide/vod",
         "group": "normal",
         "enabled": true,
-        "priority": 8
-    },
-    {
-        "id": "jyzyapicom",
-        "name": "金鹰点播",
-        "baseUrl": "https://jyzyapi.com/provide/vod/from/jinyingyun/at/json",
-        "group": "normal",
-        "enabled": true,
-        "priority": 9
-    },
-    {
-        "id": "zuidazyme",
-        "name": "最大点播",
-        "baseUrl": "https://zuidazy.me/api.php/provide/vod",
-        "group": "normal",
-        "enabled": true,
-        "priority": 10
-    },
-    {
-        "id": "yinghua",
-        "name": "樱花资源",
-        "baseUrl": "https://m3u8.apiyhzy.com/api.php/provide/vod",
-        "group": "normal",
-        "enabled": true,
-        "priority": 11
-    },
-    {
-        "id": "uku88",
-        "name": "U酷资源88",
-        "baseUrl": "https://api.ukuapi88.com/api.php/provide/vod",
-        "group": "normal",
-        "enabled": true,
-        "priority": 12
-    },
-    {
-        "id": "wujincc",
-        "name": "无尽CC",
-        "baseUrl": "https://api.wujinapi.cc/api.php/provide/vod",
-        "group": "normal",
-        "enabled": true,
-        "priority": 13
-    },
-    {
-        "id": "niuniu",
-        "name": "牛牛点播",
-        "baseUrl": "https://api.niuniuzy.me/api.php/provide/vod",
-        "group": "normal",
-        "enabled": true,
-        "priority": 14
-    },
-    {
-        "id": "suoni",
-        "name": "索尼资源",
-        "baseUrl": "https://suoniapi.com/api.php/provide/vod",
-        "group": "normal",
-        "enabled": true,
-        "priority": 15
-    },
-    {
-        "id": "yaya",
-        "name": "丫丫点播",
-        "baseUrl": "https://cj.yayazy.net/api.php/provide/vod",
-        "group": "normal",
-        "enabled": true,
-        "priority": 16
-    },
-    {
-        "id": "ikun",
-        "name": "iKun资源",
-        "baseUrl": "https://ikunzyapi.com/api.php/provide/vod",
-        "group": "normal",
-        "enabled": true,
-        "priority": 17
+        "priority": 5
     },
     {
         "id": "suonisd",
@@ -141,103 +45,7 @@
         "baseUrl": "https://xsd.sdzyapi.com/api.php/provide/vod",
         "group": "normal",
         "enabled": true,
-        "priority": 18
-    },
-    {
-        "id": "ffzy",
-        "name": "非凡影视",
-        "baseUrl": "http://ffzy5.tv/api.php/provide/vod",
-        "group": "normal",
-        "enabled": true,
-        "priority": 19
-    },
-    {
-        "id": "360zyzzcom",
-        "name": "360 资源",
-        "baseUrl": "https://360zyzz.com/api.php/provide/vod",
-        "group": "normal",
-        "enabled": true,
-        "priority": 20
-    },
-    {
-        "id": "dyttzy",
-        "name": "电影天堂资源",
-        "baseUrl": "http://caiji.dyttzyapi.com/api.php/provide/vod",
-        "group": "normal",
-        "enabled": true,
-        "priority": 21
-    },
-    {
-        "id": "lezi2",
-        "name": "乐子HTTP",
-        "baseUrl": "http://cj.lziapi.com/api.php/provide/vod",
-        "group": "normal",
-        "enabled": true,
-        "priority": 22
-    },
-    {
-        "id": "huya",
-        "name": "虎牙资源",
-        "baseUrl": "https://www.huyaapi.com/api.php/provide/vod",
-        "group": "normal",
-        "enabled": true,
-        "priority": 23
-    },
-    {
-        "id": "shandian",
-        "name": "閃電资源",
-        "baseUrl": "https://sdzyapi.com/api.php/provide/vod",
-        "group": "normal",
-        "enabled": true,
-        "priority": 24
-    },
-    {
-        "id": "baofeng2",
-        "name": "暴风APP",
-        "baseUrl": "https://app.bfzyapi.com/api.php/provide/vod",
-        "group": "normal",
-        "enabled": true,
-        "priority": 25
-    },
-    {
-        "id": "haihua",
-        "name": "海豚资源",
-        "baseUrl": "https://hhzyapi.com/api.php/provide/vod",
-        "group": "normal",
-        "enabled": true,
-        "priority": 26
-    },
-    {
-        "id": "apiyzzyapicom",
-        "name": "优质资源",
-        "baseUrl": "https://api.yzzy-api.com/inc/apijson.php",
-        "group": "normal",
-        "enabled": true,
-        "priority": 27
-    },
-    {
-        "id": "yilingba2",
-        "name": "1080JSON",
-        "baseUrl": "https://api.1080zyku.com/inc/apijson.php",
-        "group": "normal",
-        "enabled": true,
-        "priority": 28
-    },
-    {
-        "id": "tyyszy",
-        "name": "天涯资源",
-        "baseUrl": "https://tyyszy.com/api.php/provide/vod",
-        "group": "normal",
-        "enabled": true,
-        "priority": 29
-    },
-    {
-        "id": "zuid",
-        "name": "最大资源",
-        "baseUrl": "https://api.zuidapi.com/api.php/provide/vod",
-        "group": "normal",
-        "enabled": true,
-        "priority": 30
+        "priority": 6
     },
     {
         "id": "modudongman",
@@ -245,23 +53,143 @@
         "baseUrl": "https://caiji.moduapi.cc/api.php/provide/vod",
         "group": "normal",
         "enabled": true,
-        "priority": 31
+        "priority": 7
     },
     {
-        "id": "hongniu3",
-        "name": "红牛资源3",
-        "baseUrl": "https://www.hongniuzy3.com/api.php/provide/vod",
+        "id": "zuidazyme",
+        "name": "最大点播",
+        "baseUrl": "https://zuidazy.me/api.php/provide/vod",
         "group": "normal",
         "enabled": true,
-        "priority": 32
+        "priority": 8
     },
     {
-        "id": "jinying",
-        "name": "金鹰点播",
-        "baseUrl": "https://jinyingzy.com/api.php/provide/vod",
+        "id": "360zyzzcom",
+        "name": "360 资源",
+        "baseUrl": "https://360zyzz.com/api.php/provide/vod",
         "group": "normal",
         "enabled": true,
-        "priority": 33
+        "priority": 9
+    },
+    {
+        "id": "haihua",
+        "name": "海豚资源",
+        "baseUrl": "https://hhzyapi.com/api.php/provide/vod",
+        "group": "normal",
+        "enabled": true,
+        "priority": 10
+    },
+    {
+        "id": "wujincc",
+        "name": "无尽CC",
+        "baseUrl": "https://api.wujinapi.cc/api.php/provide/vod",
+        "group": "normal",
+        "enabled": true,
+        "priority": 11
+    },
+    {
+        "id": "yinghua",
+        "name": "樱花资源",
+        "baseUrl": "https://m3u8.apiyhzy.com/api.php/provide/vod",
+        "group": "normal",
+        "enabled": true,
+        "priority": 12
+    },
+    {
+        "id": "uku88",
+        "name": "U酷资源88",
+        "baseUrl": "https://api.ukuapi88.com/api.php/provide/vod",
+        "group": "normal",
+        "enabled": true,
+        "priority": 13
+    },
+    {
+        "id": "hongniu",
+        "name": "红牛资源",
+        "baseUrl": "https://www.hongniuzy2.com/api.php/provide/vod",
+        "group": "normal",
+        "enabled": true,
+        "priority": 14
+    },
+    {
+        "id": "tianyazy",
+        "name": "天涯海角",
+        "baseUrl": "https://tyyszyapi.com/api.php/provide/vod",
+        "group": "normal",
+        "enabled": true,
+        "priority": 15
+    },
+    {
+        "id": "ikun",
+        "name": "iKun资源",
+        "baseUrl": "https://ikunzyapi.com/api.php/provide/vod",
+        "group": "normal",
+        "enabled": true,
+        "priority": 16
+    },
+    {
+        "id": "yaya",
+        "name": "丫丫点播",
+        "baseUrl": "https://cj.yayazy.net/api.php/provide/vod",
+        "group": "normal",
+        "enabled": true,
+        "priority": 17
+    },
+    {
+        "id": "baiduyun",
+        "name": "百度云资源",
+        "baseUrl": "https://api.apibdzy.com/api.php/provide/vod",
+        "group": "normal",
+        "enabled": true,
+        "priority": 18
+    },
+    {
+        "id": "baofeng2",
+        "name": "暴风APP",
+        "baseUrl": "https://app.bfzyapi.com/api.php/provide/vod",
+        "group": "normal",
+        "enabled": true,
+        "priority": 19
+    },
+    {
+        "id": "aidan",
+        "name": "爱蛋资源",
+        "baseUrl": "https://lovedan.net/api.php/provide/vod",
+        "group": "normal",
+        "enabled": true,
+        "priority": 20
+    },
+    {
+        "id": "shandian",
+        "name": "閃電资源",
+        "baseUrl": "https://sdzyapi.com/api.php/provide/vod",
+        "group": "normal",
+        "enabled": true,
+        "priority": 21
+    },
+    {
+        "id": "apiyzzyapicom",
+        "name": "优质资源",
+        "baseUrl": "https://api.yzzy-api.com/inc/apijson.php",
+        "group": "normal",
+        "enabled": true,
+        "priority": 22
+    },
+    {
+        "id": "wolong2",
+        "name": "卧龙采集",
+        "baseUrl": "https://collect.wolongzyw.com/api.php/provide/vod",
+        "group": "normal",
+        "enabled": true,
+        "priority": 23
+    },
+    {
+        "id": "suoni",
+        "name": "索尼资源",
+        "baseUrl": "https://suoniapi.com/api.php/provide/vod",
+        "group": "normal",
+        "enabled": true,
+        "priority": 24
     },
     {
         "id": "apimaoyanapitop",
@@ -269,7 +197,31 @@
         "baseUrl": "https://api.maoyanapi.top/api.php/provide/vod",
         "group": "normal",
         "enabled": true,
-        "priority": 34
+        "priority": 25
+    },
+    {
+        "id": "jisu",
+        "name": "极速资源",
+        "baseUrl": "https://jszyapi.com/api.php/provide/vod",
+        "group": "normal",
+        "enabled": true,
+        "priority": 26
+    },
+    {
+        "id": "ffzy",
+        "name": "非凡影视",
+        "baseUrl": "http://ffzy5.tv/api.php/provide/vod",
+        "group": "normal",
+        "enabled": true,
+        "priority": 27
+    },
+    {
+        "id": "cjlzcaijicom",
+        "name": "量子资源",
+        "baseUrl": "https://cj.lzcaiji.com/api.php/provide/vod",
+        "group": "normal",
+        "enabled": true,
+        "priority": 28
     },
     {
         "id": "mdzy",
@@ -277,15 +229,55 @@
         "baseUrl": "https://www.mdzyapi.com/api.php/provide/vod",
         "group": "normal",
         "enabled": true,
-        "priority": 35
+        "priority": 29
     },
     {
-        "id": "piaoling",
-        "name": "飘零资源",
-        "baseUrl": "https://p2100.net/api.php/provide/vod",
+        "id": "jinying",
+        "name": "金鹰点播",
+        "baseUrl": "https://jinyingzy.com/api.php/provide/vod",
         "group": "normal",
         "enabled": true,
-        "priority": 36
+        "priority": 30
+    },
+    {
+        "id": "niuniu",
+        "name": "牛牛点播",
+        "baseUrl": "https://api.niuniuzy.me/api.php/provide/vod",
+        "group": "normal",
+        "enabled": true,
+        "priority": 31
+    },
+    {
+        "id": "subo",
+        "name": "速博资源",
+        "baseUrl": "https://subocaiji.com/api.php/provide/vod",
+        "group": "normal",
+        "enabled": true,
+        "priority": 32
+    },
+    {
+        "id": "wolong",
+        "name": "卧龙资源",
+        "baseUrl": "https://wolongzyw.com/api.php/provide/vod",
+        "group": "normal",
+        "enabled": true,
+        "priority": 33
+    },
+    {
+        "id": "huya",
+        "name": "虎牙资源",
+        "baseUrl": "https://www.huyaapi.com/api.php/provide/vod",
+        "group": "normal",
+        "enabled": true,
+        "priority": 34
+    },
+    {
+        "id": "bubugao",
+        "name": "步步高资源",
+        "baseUrl": "https://api.yparse.com/api/json",
+        "group": "normal",
+        "enabled": true,
+        "priority": 35
     },
     {
         "id": "leba",
